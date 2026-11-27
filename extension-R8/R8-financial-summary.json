@@ -1,0 +1,34 @@
+{
+  "revision": "R8",
+  "eps": {
+    "direct_cost_ex_vat": 881245.86,
+    "overhead_10pct": 88124.59,
+    "subtotal_cd_gg": 969370.45,
+    "contingency_15pct": 145405.57,
+    "total_expected_cost": 1114776.01,
+    "profit_nok": 196725.18,
+    "selling_price_ex_vat": 1311501.19,
+    "margin_on_sales_pct": 15.0,
+    "vat_25pct": 327875.3,
+    "selling_price_inc_vat": 1639376.49,
+    "breakeven_overrun_nok": 342130.75,
+    "breakeven_overrun_pct_of_cd": 38.82
+  },
+  "mineral": {
+    "direct_cost_ex_vat": 877604.86,
+    "overhead_10pct": 87760.49,
+    "subtotal_cd_gg": 965365.35,
+    "contingency_15pct": 144804.8,
+    "total_expected_cost": 1110170.15,
+    "profit_nok": 195912.38,
+    "selling_price_ex_vat": 1306082.53,
+    "margin_on_sales_pct": 15.0,
+    "vat_25pct": 326520.63,
+    "selling_price_inc_vat": 1632603.16,
+    "breakeven_overrun_nok": 340717.18,
+    "breakeven_overrun_pct_of_cd": 38.82
+  },
+  "municipal_fee_ex_mva": 14500.0,
+  "total_person_hours": 375.0,
+  "active_site_days": 16
+}

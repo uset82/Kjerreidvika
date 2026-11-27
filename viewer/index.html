@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f6f8">
+  <link rel="icon" href="data:,">
+  <title>Kjerreidvika R8 | ELINGE</title>
+  <link rel="stylesheet" href="./styles.css?v=r8-i18n1">
+</head>
+<body>
+  <header class="header">
+    <a class="identity" id="brand-home" href="./?revision=R8&stage=finished&lang=no">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V9L12 4l8 5v10M4 19l8-4.5 8 4.5M12 4v10.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      ELINGE
+    </a>
+    <span class="header-divider" aria-hidden="true"></span>
+    <span class="header-label" id="header-label">Kjerreidvika · DHL-lasterampe</span>
+
+    <div class="header-actions">
+      <div class="lang-switcher" id="lang-switcher" role="group" aria-label="Velg språk">
+        <button type="button" data-lang="no" aria-pressed="true">Norsk</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+        <button type="button" data-lang="es" aria-pressed="false">Español</button>
+      </div>
+      <div class="header-revision">
+        <span id="active-rev-label">Aktiv revisjon</span>
+        <nav class="revisions" aria-label="Modellrevisjon">
+          <a href="./?revision=R8&stage=finished&lang=no" data-revision="R8" aria-current="page">R8</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <div class="project-heading">
+      <div>
+        <h1>Kjerreidvika</h1>
+        <p id="model-description">Utvidelse på 3,00 m i plan med lasterampen ved adkomsttrappen</p>
+      </div>
+      <p class="location"><span id="location-label">Koordinater Bergen</span><span>60.33935° N, 5.24668° E</span></p>
+    </div>
+
+    <nav id="extension-stages" class="extension-options" aria-label="Byggefaser revisjon R8" hidden></nav>
+
+    <div class="project-grid">
+      <section class="model" aria-label="Interaktiv 3D-modell">
+        <div class="viewport" id="viewport" tabindex="0" aria-label="3D-visning av lasterampe" aria-describedby="view-help">
+          <div class="scene" id="scene" aria-hidden="true" hidden></div>
+          <div id="measurement-labels" class="measurement-labels" aria-hidden="true"></div>
+          <img class="fallback-image" id="fallback-image" alt="Statisk visning av Kjerreidvika R8" hidden>
+          <div class="view-tag"><span id="view-type">3D-visning</span></div>
+          <p class="view-status" id="view-status" role="status">Laster 3D-modell…</p>
+        </div>
+        <div class="toolbar">
+          <div class="tools" role="group" aria-label="Kamerakontroller">
+            <button type="button" id="fit" disabled><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="fit-label">Tilpass</span></button>
+            <button type="button" id="reset" disabled><svg class="icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 11a8 8 0 1 1 1.8 6M4 6v5h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="reset-label">Tilbakestill</span></button>
+            <span class="tool-divider" aria-hidden="true"></span>
+            <button type="button" id="zoom-in" class="square-tool" aria-label="Zoom inn" disabled>+</button>
+            <button type="button" id="zoom-out" class="square-tool" aria-label="Zoom ut" disabled>−</button>
+          </div>
+          <p id="view-help">Dra eller bruk piltaster for å rotere · Rull eller + / − for zoom</p>
+        </div>
+      </section>
+
+      <aside class="inspector" aria-label="Modellinspektør">
+        <section class="stage-notes" id="stage-notes" aria-labelledby="stage-heading" hidden>
+          <h2 id="stage-heading"></h2>
+          <dl>
+            <dt id="retained-label">Omfang i fasen</dt><dd id="retained-description"></dd>
+            <dt id="stage-gate-label"></dt><dd id="stage-gate-description"></dd>
+          </dl>
+          <a id="civil-base-link" href="#civil-base" hidden>Se oppbygning av fundament og gulv ↓</a>
+          <a id="dashboard-jump-link" class="dashboard-jump-link" href="#r8-project-dashboard">Gå til prisoverslag, fremdrift og tilbud ↓</a>
+        </section>
+
+        <div class="inspector-heading">
+          <h2 id="inspector-title">Deler i modellen</h2>
+          <p id="component-count" aria-live="polite">Laster deler…</p>
+        </div>
+        <input id="component-filter" class="component-filter" type="search" placeholder="Filtrer deler…" aria-label="Filtrer deler…" hidden>
+        <div id="component-toolbar" class="component-toolbar" hidden>
+          <button id="isolate" type="button" aria-pressed="false">Isoler del</button>
+          <button id="clear" type="button">Fjern valg</button>
+        </div>
+        <p id="part-basis" class="part-basis" hidden></p>
+        <ul class="component-list" id="component-list"></ul>
+        <div class="notes">
+          <h3 id="basis-heading">Modellgrunnlag</h3>
+          <p id="model-basis">Fotobasert geometri og 3D-kontrollert stålkonstruksjon (R8). Fundament og gulv bygges ferdig før stålrammen reises.</p>
+          <a id="download" href="../extension-R8/model/Kjerreidvika-Extension-R8-finished.glb" download hidden>Last ned 3D-modell (.glb) ↗</a>
+        </div>
+      </aside>
+    </div>
+
+    <section id="r8-project-dashboard" class="dhl-dashboard" lang="nb" aria-label="Prisoverslag, fremdrift og tilbud til DHL" hidden></section>
+
+    <section id="civil-base" class="civil-base" aria-labelledby="civil-base-title" hidden>
+      <h2 id="civil-base-title">Konstruktiv oppbygning på foreløpig kote +1,05 m</h2>
+      <p id="civil-base-intro">Nytt industrigulv legges i flukt med eksisterende rampe inne i en U-formet ringmur i armert betong (t = 250 mm) med pansret truckfuge J1.</p>
+      <div class="civil-sections">
+        <figure>
+          <h3 id="civil-eps-title">Lettfylling i EPS S150 blokker (anbefalt)</h3>
+          <img src="../extension-R8/model/R8-civil-eps.png" alt="Konstruksjonssnitt med EPS S150 og ringmur" width="1440" height="960" loading="lazy">
+          <figcaption id="civil-eps-cap">20 cm armert betongdekke over 65 cm EPS S150 og 20 cm drenerende pukk 8/16. Gjennomsnittlig grunnlast: 9,65 kPa (-56 %).</figcaption>
+        </figure>
+        <figure>
+          <h3 id="civil-min-title">Komprimert pukk 0/32 (alternativ)</h3>
+          <img src="../extension-R8/model/R8-civil-mineral.png" alt="Konstruksjonssnitt med komprimert pukk 0/32 og ringmur" width="1440" height="960" loading="lazy">
+          <figcaption id="civil-min-cap">20 cm armert betongdekke over 85 cm komprimert pukk 0/32 innenfor ringmuren. Gjennomsnittlig grunnlast: 22,0 kPa.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./assets/viewer.js?v=r8-i18n1"></script>
+</body>
+</html>

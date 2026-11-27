@@ -1,0 +1,62 @@
+{
+  "no": {
+    "step": {
+      "step_file": "Kjerreidvika-R8-Utvidelse-NO.step",
+      "bytes": 539364,
+      "units": "mm",
+      "named_subassemblies": 15,
+      "sha256": "74a6e4b597f6365f2d2803d5f930f5e3de50e401332670f68ff3fdd645741646"
+    },
+    "ifc4": {
+      "ifc_file": "Kjerreidvika-R8-Utvidelse-NO.ifc",
+      "schema": "IFC4",
+      "units": "m",
+      "parts": 112,
+      "triangles": 13960,
+      "express_validation": "pass",
+      "maximum_bounds_difference_m": 0.0,
+      "maximum_area_difference_m2": 0.0,
+      "sha256": "a35a908f4412f34e527bc7f50d895cab24c65de9b8f692e15aa57664bb65f713"
+    }
+  },
+  "en": {
+    "step": {
+      "step_file": "Kjerreidvika-R8-Extension-EN.step",
+      "bytes": 539496,
+      "units": "mm",
+      "named_subassemblies": 15,
+      "sha256": "546a170b2af19b354009c98be297b66946b8bcde91c0510cf2b126f3591d8d72"
+    },
+    "ifc4": {
+      "ifc_file": "Kjerreidvika-R8-Extension-EN.ifc",
+      "schema": "IFC4",
+      "units": "m",
+      "parts": 112,
+      "triangles": 13960,
+      "express_validation": "pass",
+      "maximum_bounds_difference_m": 0.0,
+      "maximum_area_difference_m2": 0.0,
+      "sha256": "97a0e0dd0b110234fe78cf34fe333abb4d5a0455aa42f786ab9768b13fcc9bd2"
+    }
+  },
+  "es": {
+    "step": {
+      "step_file": "Kjerreidvika-R8-Ampliacion-ES.step",
+      "bytes": 539559,
+      "units": "mm",
+      "named_subassemblies": 15,
+      "sha256": "c136afc3ce7d4c28dc09a9175813ba8f282c00a61f738f7ca2e4696174138549"
+    },
+    "ifc4": {
+      "ifc_file": "Kjerreidvika-R8-Ampliacion-ES.ifc",
+      "schema": "IFC4",
+      "units": "m",
+      "parts": 112,
+      "triangles": 13960,
+      "express_validation": "pass",
+      "maximum_bounds_difference_m": 0.0,
+      "maximum_area_difference_m2": 0.0,
+      "sha256": "cfe4154c0dc64861648829b5b6e9d3b9a5233cd1524d648be899d384016e1e42"
+    }
+  }
+}

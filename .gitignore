@@ -1,0 +1,15 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS, Office & Blender temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.blend1
+*.blend2
+*.tmp
+*.bak
+*.swp

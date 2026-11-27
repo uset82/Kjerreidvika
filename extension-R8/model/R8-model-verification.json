@@ -1,0 +1,123 @@
+{
+  "revision": "R8",
+  "maturity": "conceptual",
+  "source_r5": {
+    "path": "../../extension-R5/model/Kjerreidvika-Extension-R5.blend",
+    "sha256": "5fee27567d457e8ceac36d200b952945dd83570568040e9051c298319f7467ef"
+  },
+  "provisional_dock_level_m": 1.05,
+  "states": {
+    "existing": {
+      "scene": "01 Existente \u00b7 muelle actual",
+      "mesh_count": 88,
+      "triangle_count": 11488,
+      "has_thick_frame": false,
+      "has_middle_roof_beam_ext": false,
+      "has_rear_x_braces_both_sides": false,
+      "has_continuous_girts": false,
+      "has_new_exterior_prop": false
+    },
+    "civil-eps": {
+      "scene": "02 Civil EPS \u00b7 cimentacion y piso",
+      "mesh_count": 107,
+      "triangle_count": 11716,
+      "has_thick_frame": true,
+      "has_middle_roof_beam_ext": false,
+      "has_rear_x_braces_both_sides": false,
+      "has_continuous_girts": false,
+      "has_new_exterior_prop": false
+    },
+    "civil-mineral": {
+      "scene": "03 Civil Piedra \u00b7 cimentacion y piso",
+      "mesh_count": 106,
+      "triangle_count": 11704,
+      "has_thick_frame": true,
+      "has_middle_roof_beam_ext": false,
+      "has_rear_x_braces_both_sides": false,
+      "has_continuous_girts": false,
+      "has_new_exterior_prop": false
+    },
+    "steel": {
+      "scene": "04 Acero reforzado \u00b7 Thick Frame y cruces",
+      "mesh_count": 127,
+      "triangle_count": 16204,
+      "has_thick_frame": true,
+      "has_middle_roof_beam_ext": true,
+      "has_rear_x_braces_both_sides": true,
+      "has_continuous_girts": true,
+      "has_new_exterior_prop": true
+    },
+    "finished": {
+      "scene": "05 Terminado \u00b7 paso abierto reforzado",
+      "mesh_count": 113,
+      "triangle_count": 13972,
+      "has_thick_frame": true,
+      "has_middle_roof_beam_ext": true,
+      "has_rear_x_braces_both_sides": true,
+      "has_continuous_girts": true,
+      "has_new_exterior_prop": true
+    }
+  },
+  "artifacts": {
+    "Kjerreidvika-R8-Actual.blend": {
+      "sha256": "a0c1c9d8490ea7018a57f07c46bc9b247e7c58652fdec27d9912388ee1654633",
+      "bytes": 3030365
+    },
+    "Kjerreidvika-R8-Actual.glb": {
+      "sha256": "4ca650719cb96245d1d7648d89a6b104616d52759badb7988b280f2aa015b40f",
+      "bytes": 543308
+    },
+    "Kjerreidvika-Extension-R8-existing.glb": {
+      "sha256": "baf69f9dbfa150ce1ca08be816092a18f09b15cbd22191a1b16a50477867f5f5",
+      "bytes": 543508
+    },
+    "R8-existing.png": {
+      "sha256": "abd0bc86a7bc015813fca48ac30bc1ed25cdb97326f2081418ea2d9858e366d8",
+      "bytes": 1331906
+    },
+    "R8-existing-interior-framing.png": {
+      "sha256": "bddd7ce78e80724a92d02064c5a90066f381081e8181ac0ad2edafdc3f0c82f6",
+      "bytes": 1499255
+    },
+    "Kjerreidvika-Extension-R8-civil-eps.glb": {
+      "sha256": "7d7d86bf553a4f57853d0b4c46fc37e3dc6789fd4288977b28bcc51dda806092",
+      "bytes": 572272
+    },
+    "R8-civil-eps.png": {
+      "sha256": "01a527488ee79787bcb387346cbe3dea8d7c8ac100dbcc53426ccda02b76b201",
+      "bytes": 1196700
+    },
+    "Kjerreidvika-Extension-R8-civil-mineral.glb": {
+      "sha256": "46326ea7242287ca991054c8e2ecd476ca4fa585070ec6f9e8d5b671e53d0788",
+      "bytes": 570888
+    },
+    "R8-civil-mineral.png": {
+      "sha256": "fa7dd37c1e04b804292148cb173ea6a4cfc13db72dad561f0558982e090dcf78",
+      "bytes": 1196132
+    },
+    "Kjerreidvika-Extension-R8-steel.glb": {
+      "sha256": "e0ac973858722581b3c30624b8550b482fd43ad0dc20a9c275bbd025cca85f39",
+      "bytes": 773224
+    },
+    "R8-steel.png": {
+      "sha256": "b45ed4fba444df8e39bd17b21b901968577e4148335ca9b1e5721822f630c457",
+      "bytes": 1219655
+    },
+    "Kjerreidvika-Extension-R8-finished.glb": {
+      "sha256": "0016b6cdd8e1c38f653e3b7fb49cee4545078c3d54382f999e84193d1835580f",
+      "bytes": 661876
+    },
+    "R8-finished.png": {
+      "sha256": "fc9ea48aad74784dab6ff30128fe9d3d5095ef352dbeec7c33a8445d7d12c73e",
+      "bytes": 1208953
+    },
+    "R8-finished-interior-framing.png": {
+      "sha256": "d86b24a30149c255c915b0f11981a1d851c1d2a24a2b59e3aed69400da323b29",
+      "bytes": 1281567
+    },
+    "Kjerreidvika-R8-Ampliacion.blend": {
+      "sha256": "524dde41143ade74d5bd0fd30f9141597ef2fae230e90ce7cdb3face2a1ffc73",
+      "bytes": 3308169
+    }
+  }
+}

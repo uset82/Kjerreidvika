@@ -1,0 +1,913 @@
+{
+  "schema_version": 1,
+  "project": "Kjerreidvika",
+  "source": {
+    "provider": "Dropbox",
+    "label": "Kjerreidvika user-shared folder",
+    "archive_photo_count": 28,
+    "preview_prefetch_photo_count": 16,
+    "private_share_link_recorded": false
+  },
+  "original_total_bytes": 50803679,
+  "measurement_status": "Photographed readings present. Reference points, instrument mode and an independent check are pending.",
+  "preview_processing": "Primary frame, display orientation, sRGB where camera profile is embedded, thumbnail fit to 1920 px, JPEG quality 91, no crop or EXIF.",
+  "photo_records": [
+    {
+      "id": "IMG_0949",
+      "original": "images/IMG_0949.HEIC",
+      "download_archive_path": "IMG_0949.HEIC",
+      "preview": "references/previews/IMG_0949.jpg",
+      "original_sha256": "cb0eb9c4d6a8bdde4c946dca5c01d3be4c748ad56a59424ab99ec7feb52330b2",
+      "original_bytes": 2971569,
+      "original_display_px": [
+        4032,
+        3024
+      ],
+      "preview_px": [
+        1920,
+        1440
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:35:57",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 26,
+        "exposure_s": 0.008264462809917356,
+        "f_number": 1.5,
+        "iso": 64
+      },
+      "view": "Exterior overview",
+      "observation": "Oblique view at the open loading edge, showing raised dock, roof-sheet underside, primary roof members, and a braced end wall."
+    },
+    {
+      "id": "IMG_0950",
+      "original": "images/IMG_0950.HEIC",
+      "download_archive_path": "IMG_0950.HEIC",
+      "preview": "references/previews/IMG_0950.jpg",
+      "original_sha256": "1a366a19fa0200835d2068afe359e7012dbb1965a5a7cd8b6e41191b17b086a7",
+      "original_bytes": 2194175,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:36:46",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 26,
+        "exposure_s": 0.0025575447570332483,
+        "f_number": 1.5,
+        "iso": 50,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Exterior overview",
+      "observation": "Ground-level oblique view of the open elevation and clad flank. Shows the front eave, loading platform, steps, and an inclined steel member."
+    },
+    {
+      "id": "IMG_0951",
+      "original": "images/IMG_0951.HEIC",
+      "download_archive_path": "IMG_0951.HEIC",
+      "preview": "references/previews/IMG_0951.jpg",
+      "original_sha256": "a5aed794dc92daa777b6f06dee5b252a85a1c0a0de3b236ab0c9ee1b07204917",
+      "original_bytes": 3398274,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:37:00",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 26,
+        "exposure_s": 0.008264462809917356,
+        "f_number": 1.5,
+        "iso": 100,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Column base",
+      "observation": "Close-up of the steel member base at the concrete dock corner, with adjacent blue trim and visible surface discoloration. Concealed fixings are outside the view."
+    },
+    {
+      "id": "IMG_0952",
+      "original": "images/IMG_0952.HEIC",
+      "download_archive_path": "IMG_0952.HEIC",
+      "preview": "references/previews/IMG_0952.jpg",
+      "original_sha256": "218c3d4e228c46c39273a2891ab584aedcc49b9357b2b691464c10eacade3dc6",
+      "original_bytes": 1127635,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:37:20",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 9mm f/2.8",
+        "focal_length_mm": 9.0,
+        "focal_length_35mm_equivalent_mm": 79,
+        "exposure_s": 0.016666666666666666,
+        "f_number": 2.8,
+        "iso": 800,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Steel junction",
+      "observation": "View upward at a post head below a horizontal member. A roof member and a diagonal brace are visible at the same junction."
+    },
+    {
+      "id": "IMG_0953",
+      "original": "images/IMG_0953.HEIC",
+      "download_archive_path": "IMG_0953.HEIC",
+      "preview": "references/previews/IMG_0953.jpg",
+      "original_sha256": "73b7232a724a36f2f5cdbd261836133d217e5778b45a85036273371017cbc23f",
+      "original_bytes": 1190608,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:37:30",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 9mm f/2.8",
+        "focal_length_mm": 9.0,
+        "focal_length_35mm_equivalent_mm": 102,
+        "exposure_s": 0.016666666666666666,
+        "f_number": 2.8,
+        "iso": 320,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Steel junction",
+      "observation": "Corner close-up showing two upper steel directions, the vertical corner member, and a lower diagonal entering the frame."
+    },
+    {
+      "id": "IMG_0954",
+      "original": "images/IMG_0954.HEIC",
+      "download_archive_path": "IMG_0954.HEIC",
+      "preview": "references/previews/IMG_0954.jpg",
+      "original_sha256": "13437d488b65f3b2cd0d6d13496fd4656caa26391212f4248ac24d67976f61c6",
+      "original_bytes": 1493847,
+      "original_display_px": [
+        4032,
+        3024
+      ],
+      "preview_px": [
+        1920,
+        1440
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:37:57",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 1.57mm f/1.8",
+        "focal_length_mm": 1.57,
+        "focal_length_35mm_equivalent_mm": 23,
+        "exposure_s": 0.010101010101010102,
+        "f_number": 1.8,
+        "iso": 160
+      },
+      "view": "Interior overview",
+      "observation": "Wide view of an interior bay with roof beams and diagonals, a braced corrugated wall and the open dock edge."
+    },
+    {
+      "id": "IMG_0955",
+      "original": "images/IMG_0955.HEIC",
+      "download_archive_path": "IMG_0955.HEIC",
+      "preview": "references/previews/IMG_0955.jpg",
+      "original_sha256": "28d0399a46cf36ed342acaf7773df9314ae69cf5c42d1ead0671287395fa5e6d",
+      "original_bytes": 1198844,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:38:24",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 74,
+        "exposure_s": 0.016666666666666666,
+        "f_number": 1.5,
+        "iso": 125,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Roof junction",
+      "observation": "Underside view of smaller transverse members meeting a larger roof member, with corrugated sheeting and a hanging cable."
+    },
+    {
+      "id": "IMG_0956",
+      "original": "images/IMG_0956.HEIC",
+      "download_archive_path": "IMG_0956.HEIC",
+      "preview": "references/previews/IMG_0956.jpg",
+      "original_sha256": "e2fe1e6f0b3c531ac393a04cfcde3b4f5c0a421a7b0d25718aa55cc206d50ca2",
+      "original_bytes": 1050833,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:39:03",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 55,
+        "exposure_s": 0.008264462809917356,
+        "f_number": 1.5,
+        "iso": 125,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Wall and roof junction",
+      "observation": "Higher context around an interior corner, with a diagonal wall brace, upper members, and corrugated cladding."
+    },
+    {
+      "id": "IMG_0957",
+      "original": "images/IMG_0957.HEIC",
+      "download_archive_path": "IMG_0957.HEIC",
+      "preview": "references/previews/IMG_0957.jpg",
+      "original_sha256": "4983f71210f1eeccacc3a984ce091a73db8949ff965991200e36f3c0c6fe7b0a",
+      "original_bytes": 1010751,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:39:06",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 55,
+        "exposure_s": 0.008928571428571428,
+        "f_number": 1.5,
+        "iso": 125,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Wall framing",
+      "observation": "Near-front view of a vertical steel member, diagonal wall brace, horizontal girt and roof member end."
+    },
+    {
+      "id": "IMG_0958",
+      "original": "images/IMG_0958.HEIC",
+      "download_archive_path": "IMG_0958.HEIC",
+      "preview": "references/previews/IMG_0958.jpg",
+      "original_sha256": "b74bf58599d9dacd5fcfdcbfc608efe90e805934eed523c23d05393bd4a9e97b",
+      "original_bytes": 1068024,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:39:10",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 55,
+        "exposure_s": 0.000945179584120983,
+        "f_number": 1.5,
+        "iso": 50,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Open-edge junction",
+      "observation": "Upward oblique view of an inclined member meeting an eave beam, with a daylight strip between the roof sheet edge and adjacent member."
+    },
+    {
+      "id": "IMG_0959",
+      "original": "images/IMG_0959.HEIC",
+      "download_archive_path": "IMG_0959.HEIC",
+      "preview": "references/previews/IMG_0959.jpg",
+      "original_sha256": "8f380fa71a3534010d825c4352c357256d3647972815fc69e353d180dc005893",
+      "original_bytes": 1467540,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:39:17",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 55,
+        "exposure_s": 0.008264462809917356,
+        "f_number": 1.5,
+        "iso": 80,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Open-edge junction",
+      "observation": "Inside view at the open edge, with roof member, narrow daylight strip, diagonal roof member, and blue vertical trim."
+    },
+    {
+      "id": "IMG_0960",
+      "original": "images/IMG_0960.HEIC",
+      "download_archive_path": "IMG_0960.HEIC",
+      "preview": "references/previews/IMG_0960.jpg",
+      "original_sha256": "b35d4cb4e7296ccfcffbb6ecda45e401f4822349eef0870bfb498b2462ae3dba",
+      "original_bytes": 1139187,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:39:19",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 55,
+        "exposure_s": 0.001,
+        "f_number": 1.5,
+        "iso": 50,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Open-edge junction",
+      "observation": "Upward view below the roof lip showing the visible gap alongside the eave beam and the upper end of an inclined member."
+    },
+    {
+      "id": "IMG_0961",
+      "original": "images/IMG_0961.HEIC",
+      "download_archive_path": "IMG_0961.HEIC",
+      "preview": "references/previews/IMG_0961.jpg",
+      "original_sha256": "09377ce2b10c554ea1ca2afffc402281449c458f30e83245c2248ec4df71fceb",
+      "original_bytes": 1712433,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:39:23",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 1.57mm f/1.8",
+        "focal_length_mm": 1.57,
+        "focal_length_35mm_equivalent_mm": 23,
+        "exposure_s": 0.010101010101010102,
+        "f_number": 1.8,
+        "iso": 32,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Open-edge context",
+      "observation": "Wider view linking the inclined-member junction with the dock corner, exterior steps, and adjacent corrugated wall."
+    },
+    {
+      "id": "IMG_0962",
+      "original": "images/IMG_0962.HEIC",
+      "download_archive_path": "IMG_0962.HEIC",
+      "preview": "references/previews/IMG_0962.jpg",
+      "original_sha256": "183ffeaf038c856ec8a1acdd417d891d4e81cf1a012f91cff23f2302cc173aab",
+      "original_bytes": 1527019,
+      "original_display_px": [
+        4032,
+        3024
+      ],
+      "preview_px": [
+        1920,
+        1440
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:39:33",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 1.57mm f/1.8",
+        "focal_length_mm": 1.57,
+        "focal_length_35mm_equivalent_mm": 23,
+        "exposure_s": 0.010101010101010102,
+        "f_number": 1.8,
+        "iso": 125
+      },
+      "view": "Interior overview",
+      "observation": "Wide overlapping overview of the roof bracing, braced end wall, loading deck and left open edge."
+    },
+    {
+      "id": "IMG_0963",
+      "original": "images/IMG_0963.HEIC",
+      "download_archive_path": "IMG_0963.HEIC",
+      "preview": "references/previews/IMG_0963.jpg",
+      "original_sha256": "9c09d3f0455477e20471b80a99b7ce6520d42e5fee5c521d2982ad433fb39ca0",
+      "original_bytes": 3076891,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:43:19",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 1.57mm f/1.8",
+        "focal_length_mm": 1.57,
+        "focal_length_35mm_equivalent_mm": 13,
+        "exposure_s": 0.010101010101010102,
+        "f_number": 1.8,
+        "iso": 80,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Exterior wall edge",
+      "observation": "Close exterior view of blue corner trim, corrugated wall and concrete base at the rear of the view."
+    },
+    {
+      "id": "IMG_0964",
+      "original": "images/IMG_0964.HEIC",
+      "download_archive_path": "IMG_0964.HEIC",
+      "preview": "references/previews/IMG_0964.jpg",
+      "original_sha256": "99608054e13f15bf0b953294b26988e4ef6ffdc65bdc1b623fa2b3439927e5fc",
+      "original_bytes": 2272600,
+      "original_display_px": [
+        4032,
+        3024
+      ],
+      "preview_px": [
+        1920,
+        1440
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:43:23",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 1.57mm f/1.8",
+        "focal_length_mm": 1.57,
+        "focal_length_35mm_equivalent_mm": 13,
+        "exposure_s": 0.010101010101010102,
+        "f_number": 1.8,
+        "iso": 125,
+        "orientation_tag_before_normalization": 3
+      },
+      "view": "Exterior side wall",
+      "observation": "Ground-level view along a long corrugated wall above a raised concrete plinth. Some wall area is obscured by stock."
+    },
+    {
+      "id": "IMG_0965",
+      "original": "images/IMG_0965.HEIC",
+      "download_archive_path": "IMG_0965.HEIC",
+      "preview": "references/previews/IMG_0965.jpg",
+      "original_sha256": "a7eefd4a431601df0ab731ccf38dd34672342e2128ded8d0851a69948f0500ab",
+      "original_bytes": 2025080,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:44:28",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 26,
+        "exposure_s": 0.008264462809917356,
+        "f_number": 1.5,
+        "iso": 125,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Wall framing",
+      "observation": "Interior wall view with diagonal brace, vertical post and horizontal framing below the roof edge."
+    },
+    {
+      "id": "IMG_0966",
+      "original": "images/IMG_0966.HEIC",
+      "download_archive_path": "IMG_0966.HEIC",
+      "preview": "references/previews/IMG_0966.jpg",
+      "original_sha256": "caf8a2ee5628ed058a2f363cae57554e46581a50ef1d49b4780c3a7526599d0d",
+      "original_bytes": 3163924,
+      "original_display_px": [
+        4032,
+        3024
+      ],
+      "preview_px": [
+        1920,
+        1440
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:45:46",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 26,
+        "exposure_s": 0.013888888888888888,
+        "f_number": 1.5,
+        "iso": 125
+      },
+      "view": "Roof framing",
+      "observation": "Wide underside view of repeated transverse roof members crossing a larger primary member, with roof sheeting, lights and a thin diagonal."
+    },
+    {
+      "id": "IMG_0967",
+      "original": "images/IMG_0967.HEIC",
+      "download_archive_path": "IMG_0967.HEIC",
+      "preview": "references/previews/IMG_0967.jpg",
+      "original_sha256": "022d116964a67c0170d0ba29c26a6c29e49396396ce17f6709bbff5be4f7bf0a",
+      "original_bytes": 3171793,
+      "original_display_px": [
+        4032,
+        3024
+      ],
+      "preview_px": [
+        1920,
+        1440
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:45:54",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 26,
+        "exposure_s": 0.013888888888888888,
+        "f_number": 1.5,
+        "iso": 125
+      },
+      "view": "Roof framing",
+      "observation": "Complementary underside view of a primary member and intersecting smaller roof members. Useful for identifying the member hierarchy."
+    },
+    {
+      "id": "IMG_0968",
+      "original": "images/IMG_0968.HEIC",
+      "download_archive_path": "IMG_0968.HEIC",
+      "preview": "references/previews/IMG_0968.jpg",
+      "original_sha256": "9db33c5e848dc3678fcb6945c50c80e34558a4f7de0728a831795fbc15e89935",
+      "original_bytes": 1161790,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:46:06",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 51,
+        "exposure_s": 0.008264462809917356,
+        "f_number": 1.5,
+        "iso": 100,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Roof-to-wall junction",
+      "observation": "Oblique view of a primary roof member meeting the wall frame at a post, between corrugated roof and wall sheeting."
+    },
+    {
+      "id": "IMG_0969",
+      "original": "images/IMG_0969.HEIC",
+      "download_archive_path": "IMG_0969.HEIC",
+      "preview": "references/previews/IMG_0969.jpg",
+      "original_sha256": "bea1d9efd4a726f771876ce046adc7d9f8b5918efd61c30a040066323e2ea706",
+      "original_bytes": 1129501,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:46:07",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 51,
+        "exposure_s": 0.008264462809917356,
+        "f_number": 1.5,
+        "iso": 80,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Wall and roof junction",
+      "observation": "Wall-side steel and roof edge above a corrugated wall with a visible plywood infill panel."
+    },
+    {
+      "id": "IMG_0970",
+      "original": "images/IMG_0970.HEIC",
+      "download_archive_path": "IMG_0970.HEIC",
+      "preview": "references/previews/IMG_0970.jpg",
+      "original_sha256": "61c78933f0c83af382c09ae7891de0b05bce91de0ed35b99ab5e7485a5d4098c",
+      "original_bytes": 1274104,
+      "original_display_px": [
+        4032,
+        3024
+      ],
+      "preview_px": [
+        1920,
+        1440
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:46:12",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 1.57mm f/1.8",
+        "focal_length_mm": 1.57,
+        "focal_length_35mm_equivalent_mm": 25,
+        "exposure_s": 0.010101010101010102,
+        "f_number": 1.8,
+        "iso": 100
+      },
+      "view": "Interior framing context",
+      "observation": "Wider view of the same wall line, plywood panel, roof member and roof-plane diagonal."
+    },
+    {
+      "id": "IMG_0971",
+      "original": "images/IMG_0971.HEIC",
+      "download_archive_path": "IMG_0971.HEIC",
+      "preview": "references/previews/IMG_0971.jpg",
+      "original_sha256": "dbac2bf191578b3eab3ddbd6c368672100c08fcb5bcc7ed04f1d30baf9bd6220",
+      "original_bytes": 1249938,
+      "original_display_px": [
+        4032,
+        3024
+      ],
+      "preview_px": [
+        1920,
+        1440
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:48:27",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 52,
+        "exposure_s": 0.004830917874396135,
+        "f_number": 1.5,
+        "iso": 40
+      },
+      "view": "Front elevation reference",
+      "observation": "Near-frontal view of the partially framed open elevation, roof edge, dock wall, left stair, posts and upper horizontal members. The view crops beyond the right edge."
+    },
+    {
+      "id": "IMG_0972",
+      "original": "images/IMG_0972.HEIC",
+      "download_archive_path": "IMG_0972.HEIC",
+      "preview": "references/previews/IMG_0972.jpg",
+      "original_sha256": "fa31d02225abc3491af9e3d0e6dc1281b04b4fb517302b2ab0217fb7267f4001",
+      "original_bytes": 1259454,
+      "original_display_px": [
+        4032,
+        3024
+      ],
+      "preview_px": [
+        1920,
+        1440
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:48:29",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 52,
+        "exposure_s": 0.007692307692307693,
+        "f_number": 1.5,
+        "iso": 32
+      },
+      "view": "Front elevation reference",
+      "observation": "Second overlapping near-frontal photograph of the open elevation, useful for checking visible alignment and relative proportions. The view crops beyond the right edge."
+    },
+    {
+      "id": "IMG_0973",
+      "original": "images/IMG_0973.HEIC",
+      "download_archive_path": "IMG_0973.HEIC",
+      "preview": "references/previews/IMG_0973.jpg",
+      "original_sha256": "206c9715b80b6002bb3d034619803a22a2256b2e77a83f50edd2bcf972f683b3",
+      "original_bytes": 2078180,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:52:07",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 26,
+        "exposure_s": 0.008771929824561403,
+        "f_number": 1.5,
+        "iso": 125,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Braced wall corner",
+      "observation": "Interior corner linking roof-plane diagonals, a diagonal wall brace, upper wall steel, vertical cladding and horizontal girts."
+    },
+    {
+      "id": "IMG_0975",
+      "original": "images/IMG_0975.HEIC",
+      "download_archive_path": "IMG_0975.HEIC",
+      "preview": "references/previews/IMG_0975.jpg",
+      "original_sha256": "a2be5a662eb53ddf7ac92dbebe92429912e63afb622163ac4876c5640d8c40d6",
+      "original_bytes": 3259353,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:56:36",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 5.7mm f/1.5",
+        "focal_length_mm": 5.7,
+        "focal_length_35mm_equivalent_mm": 26,
+        "exposure_s": 0.014925373134328358,
+        "f_number": 1.5,
+        "iso": 125,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Roof-plane bracing",
+      "observation": "Upward view of two thin diagonals crossing beneath the corrugated roof, with a larger member behind them."
+    },
+    {
+      "id": "IMG_0976",
+      "original": "images/IMG_0976.HEIC",
+      "download_archive_path": "IMG_0976.HEIC",
+      "preview": "references/previews/IMG_0976.jpg",
+      "original_sha256": "bc564addf9703d0481702583cb5f410e954e101993df58eeec09f571ff3bec13",
+      "original_bytes": 1973064,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 14:59:47",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 1.57mm f/1.8",
+        "focal_length_mm": 1.57,
+        "focal_length_35mm_equivalent_mm": 16,
+        "exposure_s": 0.010101010101010102,
+        "f_number": 1.8,
+        "iso": 100,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Candidate measurement context",
+      "observation": "Crouched observer at the open-edge dock corner. A small instrument-like object is visible at the floor, and a green spot is visible on overhead steel. Its relationship to the subsequent meter readings needs confirmation."
+    },
+    {
+      "id": "IMG_0977",
+      "original": "images/IMG_0977.HEIC",
+      "download_archive_path": "IMG_0977.HEIC",
+      "preview": "references/previews/IMG_0977.jpg",
+      "original_sha256": "3514d242fec81ed66890931e649a9904e041c8f5e86be4292d2cb5b08168f873",
+      "original_bytes": 1157268,
+      "original_display_px": [
+        3024,
+        4032
+      ],
+      "preview_px": [
+        1440,
+        1920
+      ],
+      "camera": {
+        "make": "Apple",
+        "model": "iPhone 13 Pro",
+        "captured_local": "2026:11:25 15:00:07",
+        "capture_utc_offset": "+01:00",
+        "lens": "iPhone 13 Pro back triple camera 1.57mm f/1.8",
+        "focal_length_mm": 1.57,
+        "focal_length_35mm_equivalent_mm": 26,
+        "exposure_s": 0.016666666666666666,
+        "f_number": 1.8,
+        "iso": 400,
+        "orientation_tag_before_normalization": 6
+      },
+      "view": "Meter display",
+      "observation": "Distance meter display shows 5.138 m on the upper line and 5.136 m on the lower line. The display photo does not establish either measured endpoint or the instrument mode."
+    }
+  ],
+  "measurement_evidence": {
+    "id": "E-0977",
+    "display_photo": "IMG_0977",
+    "context_photo": "IMG_0976",
+    "displayed_values": [
+      {
+        "position": "upper",
+        "value_m": 5.138
+      },
+      {
+        "position": "lower",
+        "value_m": 5.136
+      }
+    ],
+    "observed_capture_gap_s": 20,
+    "interpretation": "A local dock-floor to overhead-member measurement is plausible from nearby context. The span and the active displayed value remain unconfirmed.",
+    "required_to_apply_as_scale": [
+      "Identify both physical reference points",
+      "Identify the reading and instrument reference mode",
+      "Measure a second span for an independent check"
+    ]
+  },
+  "tool_versions": {
+    "Pillow": "13.0.0",
+    "pillow_heif": "1.9.0"
+  },
+  "camera_summary": {
+    "model": "Apple iPhone 13 Pro",
+    "notes": "EXIF shows multiple physical focal lengths and variable 35 mm-equivalent focal lengths. Group lens/crop combinations separately before attempting camera calibration. EXIF fields alone establish no metric scale."
+  },
+  "contact_sheets": [
+    "references/contact-sheet.jpg",
+    "references/contact-sheet-0949-0956.jpg",
+    "references/contact-sheet-0957-0964.jpg",
+    "references/contact-sheet-0965-0972.jpg",
+    "references/contact-sheet-0973-0977.jpg"
+  ]
+}

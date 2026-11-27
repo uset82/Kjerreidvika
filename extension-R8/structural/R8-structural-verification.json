@@ -1,0 +1,28 @@
+{
+  "solver": "PyNiteFEA 3D Space Frame",
+  "maturity": "conceptual-calculated-screening (RIB field verification required before release)",
+  "r7_unreinforced_baseline": {
+    "max_longitudinal_drift_dx_mm": 144.14,
+    "max_transverse_drift_dz_mm": 49.06,
+    "new_cantilever_tip_vertical_deflection_mm": 289.13,
+    "rear_junction_column_X0_axial_kN": 29.39,
+    "rear_junction_column_X0_utilization_eta": 0.681,
+    "total_vertical_support_reaction_kN": 312.65,
+    "passes_sls_drift_H_over_150_34mm": false,
+    "passes_uls_utilization_le_1_00": true
+  },
+  "r8_reinforced_design": {
+    "max_longitudinal_drift_dx_mm": 8.63,
+    "max_transverse_drift_dz_mm": 13.31,
+    "new_cantilever_tip_vertical_deflection_mm": 127.72,
+    "rear_junction_column_X0_axial_kN": 65.48,
+    "rear_junction_column_X0_utilization_eta": 0.183,
+    "total_vertical_support_reaction_kN": 312.65,
+    "passes_sls_drift_H_over_150_34mm": true,
+    "passes_uls_utilization_le_1_00": true
+  },
+  "improvements": {
+    "longitudinal_drift_reduction_pct": 94.0,
+    "cantilever_tip_deflection_reduction_pct": 55.8
+  }
+}

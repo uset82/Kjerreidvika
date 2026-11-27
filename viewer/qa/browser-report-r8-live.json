@@ -1,0 +1,135 @@
+{
+  "origin": "http://127.0.0.1:8766",
+  "revision": "R8",
+  "defaultLanguage": "no",
+  "browser": "158.0.4370.33",
+  "cacheControlVerified": true,
+  "stepTreeLocalized": true,
+  "stages": {
+    "existing": {
+      "url": "http://127.0.0.1:8766/viewer/?revision=R8&stage=existing",
+      "loadMs": 1198,
+      "componentCount": 88,
+      "canvasColors": 1858,
+      "status": "passed"
+    },
+    "civil-eps": {
+      "url": "http://127.0.0.1:8766/viewer/?revision=R8&stage=civil-eps",
+      "loadMs": 778,
+      "componentCount": 106,
+      "canvasColors": 2006,
+      "status": "passed"
+    },
+    "civil-mineral": {
+      "url": "http://127.0.0.1:8766/viewer/?revision=R8&stage=civil-mineral",
+      "loadMs": 742,
+      "componentCount": 105,
+      "canvasColors": 1995,
+      "status": "passed"
+    },
+    "steel": {
+      "url": "http://127.0.0.1:8766/viewer/?revision=R8&stage=steel",
+      "loadMs": 753,
+      "componentCount": 126,
+      "canvasColors": 2096,
+      "status": "passed"
+    },
+    "finished": {
+      "url": "http://127.0.0.1:8766/viewer/?revision=R8&stage=finished",
+      "loadMs": 758,
+      "componentCount": 112,
+      "canvasColors": 2084,
+      "status": "passed"
+    }
+  },
+  "languages": {
+    "no": {
+      "htmlLang": "nb",
+      "partsVerified": 112,
+      "deliverables": {
+        "Åpne tilbud til DHL (PDF)": {
+          "status": 200,
+          "file": "Tilbud-DHL-Kjerreidvika-R8-NO.pdf"
+        },
+        "6 tekniske tegninger A3 (PDF)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Tegninger-NO.pdf"
+        },
+        "Kalkyle og fremdrift (.xlsx)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Kalkyle-Fremdrift-DHL-NO.xlsx"
+        },
+        "3D CAD (.step)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Utvidelse-NO.step"
+        },
+        "BIM IFC4 (.ifc)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Utvidelse-NO.ifc"
+        }
+      },
+      "status": "passed"
+    },
+    "en": {
+      "htmlLang": "en",
+      "partsVerified": 112,
+      "deliverables": {
+        "Open DHL Proposal (PDF)": {
+          "status": 200,
+          "file": "Proposal-DHL-Kjerreidvika-R8-EN.pdf"
+        },
+        "6 Engineering Drawings A3 (PDF)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Drawings-EN.pdf"
+        },
+        "Master Budget & Schedule (.xlsx)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Budget-Schedule-DHL-EN.xlsx"
+        },
+        "3D CAD (.step)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Extension-EN.step"
+        },
+        "BIM IFC4 (.ifc)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Extension-EN.ifc"
+        }
+      },
+      "status": "passed"
+    },
+    "es": {
+      "htmlLang": "es",
+      "partsVerified": 112,
+      "deliverables": {
+        "Abrir oferta ejecutiva DHL (PDF)": {
+          "status": 200,
+          "file": "Oferta-Preliminar-DHL-Kjerreidvika-R8-ES.pdf"
+        },
+        "Planos A3 (PDF)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Planos-ES.pdf"
+        },
+        "Excel maestro (.xlsx)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Presupuesto-Cronograma-DHL-ES.xlsx"
+        },
+        "CAD 3D (.step)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Ampliacion-ES.step"
+        },
+        "BIM IFC4 (.ifc)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Ampliacion-ES.ifc"
+        }
+      },
+      "status": "passed"
+    }
+  },
+  "mobile": {
+    "viewport": "390x844",
+    "defaultLang": "nb",
+    "noHorizontalOverflow": true,
+    "status": "passed"
+  },
+  "status": "passed"
+}
