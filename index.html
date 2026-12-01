@@ -3,22 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=./viewer/?revision=R8&stage=finished">
   <title>Kjerreidvika R8 | ELINGE</title>
   <script>
-    window.location.replace('./viewer/?revision=R8&stage=finished' + window.location.hash);
+    (function () {
+      var target = './viewer/?revision=R8&stage=finished' + (window.location.search ? '&' + window.location.search.slice(1) : '');
+      window.location.replace(target);
+    })();
   </script>
+  <meta http-equiv="refresh" content="0; url=./viewer/?revision=R8&stage=finished">
   <style>
     body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #f3f6f8; color: #0f1d26; display: grid; place-items: center; min-height: 100vh; padding: 24px; }
-    main { max-width: 460px; background: #fff; border: 1px solid #d6e0e7; border-radius: 12px; padding: 28px; text-align: center; }
-    a { display: inline-block; margin-top: 14px; padding: 11px 20px; border-radius: 8px; background: #0e4f6e; color: #fff; text-decoration: none; font-weight: 600; }
+    main { max-width: 520px; width: 100%; background: #fff; border: 1px solid #d6e0e7; border-radius: 14px; padding: 28px; }
+    h1 { margin: 0 0 8px; font-size: 1.5rem; }
+    p { margin: 0 0 18px; color: #4a5d6b; line-height: 1.5; }
+    a.cta { display: inline-block; padding: 12px 18px; border-radius: 8px; background: #0e4f6e; color: #fff; text-decoration: none; font-weight: 600; }
+    .links { margin-top: 18px; padding-top: 14px; border-top: 1px solid #e6edf2; display: flex; flex-wrap: wrap; gap: 12px 18px; font-size: 0.9rem; }
+    .links a { color: #0e4f6e; font-weight: 600; }
   </style>
 </head>
 <body>
   <main>
-    <h1>Kjerreidvika R8</h1>
-    <p>Åpner 3D-visning, tegninger og foreløpig tilbud for DHL…</p>
-    <a href="./viewer/?revision=R8&stage=finished">Åpne Kjerreidvika R8 / Open Viewer</a>
+    <h1>Kjerreidvika R8 · DHL</h1>
+    <p>Åpner 3D-visning, tegninger og prisoverslag… / Opening 3D viewer, drawings and preliminary offer…</p>
+    <a class="cta" href="./viewer/?revision=R8&stage=finished">Åpne Kjerreidvika R8 / Open Viewer →</a>
+    <div class="links">
+      <a href="./extension-R8/Tilbud-DHL-Kjerreidvika-R8-NO.pdf">Tilbud PDF (NO)</a>
+      <a href="./extension-R8/Proposal-DHL-Kjerreidvika-R8-EN.pdf">Proposal PDF (EN)</a>
+      <a href="./extension-R8/drawings/Kjerreidvika-R8-Tegninger-NO.pdf">Tegninger A3 (NO)</a>
+      <a href="./extension-R8/drawings/Kjerreidvika-R8-Drawings-EN.pdf">Drawings A3 (EN)</a>
+    </div>
   </main>
 </body>
 </html>
