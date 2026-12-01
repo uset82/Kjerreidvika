@@ -669,9 +669,9 @@ def draw_s01(pdf, c: dict):
     t = c["s01"]
     fig, _ = setup_sheet(c, "S-01", t["title"], t["sub"], t["scale"])
 
-    ax1 = fig.add_axes([0.05, 0.17, 0.55, 0.66])
-    ax1.set_xlim(-3.5, 4.8)
-    ax1.set_ylim(-0.4, 6.8)
+    ax1 = fig.add_axes([0.05, 0.17, 0.54, 0.66])
+    ax1.set_xlim(-3.9, 4.8)
+    ax1.set_ylim(-0.6, 7.0)
     ax1.set_aspect("equal")
     ax1.axis("off")
     ax1.set_title(t["rear_title"], fontsize=8.4, fontweight="bold", color=C_DARK)
@@ -682,29 +682,34 @@ def draw_s01(pdf, c: dict):
     ax1.text(2.2, 0.52, t["old_base"], ha="center", va="center", fontsize=7.4, color="#4a5d6b")
 
     for px, w, col, lbl in (
-        (-2.91, 0.16, C_STEEL, "SHS 160"),
-        (0.00, 0.24, C_RED, "THICK FRAME\nX = 0"),
+        (-2.91, 0.16, C_STEEL, "C3 · SHS 160×8\n(H = 4 900)"),
+        (0.00, 0.24, C_RED, "C1 · HEB 240\n(H = 4 900)"),
         (2.12, 0.14, "#4d5656", t["old_post"]),
         (4.29, 0.12, "#4d5656", ""),
     ):
         ax1.add_patch(Rectangle((px - w / 2, 1.05), w, 4.90, facecolor=col, edgecolor="black", lw=1.0))
         if lbl:
-            ax1.text(px, 6.28 if px == 0 else 6.18, lbl, ha="center", va="bottom", fontsize=6.6, fontweight="bold", color=col)
+            ax1.text(px, 6.32 if px == 0 else 6.22, lbl, ha="center", va="bottom", fontsize=6.4, fontweight="bold", color=col)
 
     ax1.add_patch(Rectangle((-3.0, 5.95), 7.5, 0.22, facecolor=C_STEEL, edgecolor="black", lw=1.0))
+    ax1.text(-1.45, 6.24, "B6 · IPE 220 (2 910)", ha="center", va="bottom", fontsize=6.4, fontweight="bold", color=C_STEEL)
     for zg in (2.09, 3.40):
         ax1.plot([-2.91, 4.5], [zg, zg], color=C_ACCENT, lw=2.4)
-    ax1.text(3.35, 3.58, t["girts_lbl"], ha="center", fontsize=6.9, fontweight="bold", color=C_ACCENT)
+    ax1.text(3.35, 3.58, t["girts_lbl"], ha="center", fontsize=6.8, fontweight="bold", color=C_ACCENT)
 
     ax1.plot([-2.82, -0.12], [1.12, 5.90], color=C_RED, lw=2.3)
     ax1.plot([-2.82, -0.12], [5.90, 1.12], color=C_RED, lw=2.3)
+    ax1.text(-1.48, 4.55, "X1 · SHS 80×80×6", ha="center", va="center", fontsize=6.3, fontweight="bold",
+             color=C_RED, bbox=dict(facecolor="white", edgecolor=C_RED, pad=1.8))
 
-    dim_h(ax1, -2.91, 0.0, -0.22, t["dim_new_bay"], C_RED)
-    dim_h(ax1, 0.0, 2.12, -0.22, t["dim_old_bay"], C_DARK)
+    dim_h(ax1, -2.91, 0.0, -0.32, t["dim_new_bay"], C_RED, fontsize=7.2)
+    dim_h(ax1, 0.0, 2.12, -0.32, t["dim_old_bay"], C_DARK, fontsize=7.2)
+    dim_v(ax1, -3.35, 1.05, 5.95, "4 900 mm", C_DARK, fontsize=7.1)
+    dim_v(ax1, -3.35, 0.00, 1.05, "1 050", C_ACCENT, fontsize=6.6)
 
-    ax2 = fig.add_axes([0.64, 0.17, 0.32, 0.66])
-    ax2.set_xlim(-4.5, 6.4)
-    ax2.set_ylim(-0.4, 6.8)
+    ax2 = fig.add_axes([0.62, 0.17, 0.34, 0.66])
+    ax2.set_xlim(-4.7, 6.6)
+    ax2.set_ylim(-0.6, 7.0)
     ax2.set_aspect("equal")
     ax2.axis("off")
     ax2.set_title(t["side_title"], fontsize=8.2, fontweight="bold", color=C_ACCENT)
@@ -712,16 +717,20 @@ def draw_s01(pdf, c: dict):
     ax2.add_patch(Rectangle((0, 0), 5.7, 1.05, facecolor=C_CONC, edgecolor=C_ACCENT, lw=1.3))
     for py, w in ((0.0, 0.16), (2.815, 0.13), (5.58, 0.16)):
         ax2.add_patch(Rectangle((py - w / 2, 1.05), w, 5.00, facecolor=C_STEEL, edgecolor="black", lw=0.9))
-    ax2.add_patch(Rectangle((-4.05, 6.05), 9.75, 0.28, facecolor=C_STEEL, edgecolor="black", lw=1.0))
-    ax2.plot([0.0, -1.43], [1.14, 6.05], color="#5d6d7e", lw=2.8)
-    ax2.text(-1.9, 3.8, t["prop_lbl"], ha="center", fontsize=6.8, fontweight="bold", color="#34495e")
+    ax2.add_patch(Rectangle((-4.02, 6.05), 9.72, 0.28, facecolor=C_STEEL, edgecolor="black", lw=1.0))
+    ax2.text(1.0, 6.45, "B1/B2 · IPE 300 (9 620 mm)", ha="center", va="bottom", fontsize=6.5, fontweight="bold", color=C_STEEL)
+    ax2.plot([0.0, -1.45], [1.14, 6.05], color="#5d6d7e", lw=2.8)
+    ax2.text(-2.35, 3.8, t["prop_lbl"], ha="center", fontsize=6.5, fontweight="bold", color="#34495e")
     for zg in (2.09, 3.40):
         ax2.plot([0.0, 5.58], [zg, zg], color=C_ACCENT, lw=2.2)
     ax2.plot([2.89, 5.49], [1.12, 5.98], color=C_RED, lw=2.1)
     ax2.plot([2.89, 5.49], [5.98, 1.12], color=C_RED, lw=2.1)
-    ax2.text(1.4, 4.75, t["front_clear"], ha="center", fontsize=6.8, color="#4a5d6b")
-    ax2.text(4.2, 4.75, t["rear_x"], ha="center", fontsize=6.8, fontweight="bold",
+    ax2.text(1.4, 4.75, t["front_clear"], ha="center", fontsize=6.6, color="#4a5d6b")
+    ax2.text(4.2, 4.75, t["rear_x"], ha="center", fontsize=6.6, fontweight="bold",
              color=C_RED, bbox=dict(facecolor="white", edgecolor=C_RED, pad=2.0))
+    dim_h(ax2, -4.02, 0.0, -0.32, "4 020 mm", C_ACCENT, fontsize=6.9)
+    dim_h(ax2, 0.0, 5.60, -0.32, "5 600 mm", C_DARK, fontsize=6.9)
+    dim_v(ax2, 6.25, 1.05, 6.05, "5 140 / 4 900 mm", C_DARK, fontsize=6.9)
 
     pdf.savefig(fig)
     plt.close(fig)

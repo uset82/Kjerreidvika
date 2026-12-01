@@ -2,7 +2,7 @@
  * Kjerreidvika R8 - Trilingual (NO default, EN, ES) Executive Commercial,
  * Step-by-Step Sequence, Schedule, Crew & Equipment Workspace
  */
-import { DATA, DELIVERABLES, UI } from './i18n.js';
+import { DATA, DELIVERABLES, STEEL_SCHEDULE, UI } from './i18n.js';
 
 const VAT_RATE = 0.25;
 const OVERHEAD_PCT = 0.10;
@@ -327,6 +327,44 @@ export function initDashboard(currentStage, initialLang = 'no') {
               `;
             }).join('')}
           </ol>
+        </div>
+
+        <div class="dhl-step-diagram-block" id="dhl-steel-schedule-block">
+          <div class="dhl-block-head">
+            <div>
+              <h3>${t.steelTitle}</h3>
+              <p>${t.steelSub}</p>
+            </div>
+            <a class="dhl-inline-action" href="${dl.steelBriefPdf}" target="_blank" rel="noopener">${t.steelPdfBtn}</a>
+          </div>
+          <div class="dhl-table-wrap">
+            <table class="dhl-table" id="dhl-steel-schedule-table">
+              <thead>
+                <tr>
+                  <th>${t.steelTh[0]}</th>
+                  <th>${t.steelTh[1]}</th>
+                  <th>${t.steelTh[2]}</th>
+                  <th>${t.steelTh[3]}</th>
+                  <th class="num">${t.steelTh[4]}</th>
+                  <th class="num">${t.steelTh[5]}</th>
+                  <th>${t.steelTh[6]}</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${(STEEL_SCHEDULE[lang] || STEEL_SCHEDULE.no).map((sr) => `
+                  <tr>
+                    <td class="code-cell">${sr[0]}</td>
+                    <td><b>${sr[1]}</b></td>
+                    <td class="nowrap"><b>${sr[2]}</b></td>
+                    <td class="nowrap">${sr[3]}</td>
+                    <td class="num nowrap"><b>${sr[4]}</b></td>
+                    <td class="num nowrap">${sr[5]}</td>
+                    <td>${sr[6]}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
         </div>
 
         <div class="dhl-editorial-split">
@@ -666,6 +704,7 @@ export function initDashboard(currentStage, initialLang = 'no') {
         <nav class="dhl-downloads" aria-label="${t.footTitle}">
           <a class="dhl-cta-primary" href="${dl.offerPdf}" target="_blank" rel="noopener">${t.dlOffer}</a>
           <div class="dhl-doc-links">
+            <a href="${dl.steelBriefPdf}" target="_blank" rel="noopener"><b>${t.dlSteelBrief}</b></a>
             <a href="${dl.drawingsPdf}" target="_blank" rel="noopener">${t.dlDraw}</a>
             <a href="${dl.excel}" download>${t.dlExcel}</a>
             <a href="${dl.step}" download>${t.dlStep}</a>

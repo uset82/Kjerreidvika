@@ -50,6 +50,10 @@ FILES = {
     "/extension-R8/Kjerreidvika-R8-Budget-Schedule-DHL-EN.xlsx",
     "/extension-R8/Kjerreidvika-R8-Presupuesto-Cronograma-DHL-ES.xlsx",
     "/extension-R8/Kjerreidvika-R8-Presupuesto-Cronograma-DHL.xlsx",
+    # Multilingual 4-page Printable Steel Dimensions, Photos & Drawings Briefs (PDF)
+    "/extension-R8/Kjerreidvika-R8-Stalkonstruksjon-Mal-NO.pdf",
+    "/extension-R8/Kjerreidvika-R8-Steel-Dimensions-Brief-EN.pdf",
+    "/extension-R8/Kjerreidvika-R8-Dimensiones-Acero-ES.pdf",
     # Multilingual 2-page Executive Proposals (PDF + Markdown)
     "/extension-R8/Tilbud-DHL-Kjerreidvika-R8-NO.pdf",
     "/extension-R8/Tilbud-DHL-Kjerreidvika-R8-NO.md",

@@ -91,7 +91,7 @@ try {
   const page = await context.newPage();
   page.setDefaultTimeout(15000);
 
-  const cssHead = await context.request.get(`${origin}/viewer/styles.css?v=r8-i18n1`);
+  const cssHead = await context.request.get(`${origin}/viewer/styles.css?v=r8-i18n2`);
   assert.equal(cssHead.status(), 200);
   assert.match(cssHead.headers()['cache-control'] || '', /no-store/i);
   report.cacheControlVerified = true;
@@ -141,9 +141,9 @@ try {
 
       // Test all 3 languages live without page reload!
       const expectedByLang = {
-        no: { htmlLang: 'nb', partToken: 'Pansret truckfuge J1', offerSuffix: 'Tilbud-DHL-Kjerreidvika-R8-NO.pdf', stepSuffix: 'Kjerreidvika-R8-Utvidelse-NO.step', xlsxSuffix: 'Kjerreidvika-R8-Kalkyle-Fremdrift-DHL-NO.xlsx' },
-        en: { htmlLang: 'en', partToken: 'Armored forklift joint J1', offerSuffix: 'Proposal-DHL-Kjerreidvika-R8-EN.pdf', stepSuffix: 'Kjerreidvika-R8-Extension-EN.step', xlsxSuffix: 'Kjerreidvika-R8-Budget-Schedule-DHL-EN.xlsx' },
-        es: { htmlLang: 'es', partToken: 'Junta blindada para montacargas J1', offerSuffix: 'Oferta-Preliminar-DHL-Kjerreidvika-R8-ES.pdf', stepSuffix: 'Kjerreidvika-R8-Ampliacion-ES.step', xlsxSuffix: 'Kjerreidvika-R8-Presupuesto-Cronograma-DHL-ES.xlsx' },
+        no: { htmlLang: 'nb', partToken: 'Pansret truckfuge J1', offerSuffix: 'Tilbud-DHL-Kjerreidvika-R8-NO.pdf', steelSuffix: 'Kjerreidvika-R8-Stalkonstruksjon-Mal-NO.pdf', stepSuffix: 'Kjerreidvika-R8-Utvidelse-NO.step', xlsxSuffix: 'Kjerreidvika-R8-Kalkyle-Fremdrift-DHL-NO.xlsx' },
+        en: { htmlLang: 'en', partToken: 'Armored forklift joint J1', offerSuffix: 'Proposal-DHL-Kjerreidvika-R8-EN.pdf', steelSuffix: 'Kjerreidvika-R8-Steel-Dimensions-Brief-EN.pdf', stepSuffix: 'Kjerreidvika-R8-Extension-EN.step', xlsxSuffix: 'Kjerreidvika-R8-Budget-Schedule-DHL-EN.xlsx' },
+        es: { htmlLang: 'es', partToken: 'Junta blindada para montacargas J1', offerSuffix: 'Oferta-Preliminar-DHL-Kjerreidvika-R8-ES.pdf', steelSuffix: 'Kjerreidvika-R8-Dimensiones-Acero-ES.pdf', stepSuffix: 'Kjerreidvika-R8-Ampliacion-ES.step', xlsxSuffix: 'Kjerreidvika-R8-Presupuesto-Cronograma-DHL-ES.xlsx' },
       };
 
       for (const [lang, exp] of Object.entries(expectedByLang)) {
@@ -153,16 +153,20 @@ try {
         const compNames = await page.locator('#component-list button').allTextContents();
         assert.ok(compNames.some((n) => n.includes(exp.partToken)), `3D parts did not translate live to ${lang}`);
 
+        // Verify Steel Schedule Table is visible and populated (10 member groups)
+        assert.equal(await page.locator('#dhl-steel-schedule-table tbody tr').count(), 10, `Expected 10 steel schedule rows in ${lang}`);
+
         // Verify EPS <-> Mineral toggle & price parity in this language
         const priceEps = (await page.locator('#kpi-price-ex').textContent()).replace(/\s+/g, '');
         assert.match(priceEps, /1[.,]?311[.,]?501NOK/, `Unexpected EPS price in ${lang}: ${priceEps}`);
 
-        // Verify all 5 localized downloadable files return HTTP 200
+        // Verify all 6 localized downloadable files return HTTP 200
         const dlLinks = await page.locator('.dhl-downloads a').evaluateAll((els) =>
           els.map((e) => ({ text: e.textContent.trim(), href: e.href })),
         );
-        assert.equal(dlLinks.length, 5, `Expected 5 deliverable links in ${lang}`);
+        assert.equal(dlLinks.length, 6, `Expected 6 deliverable links in ${lang}`);
         assert.ok(dlLinks[0].href.endsWith(exp.offerSuffix), `Offer PDF mismatch (${lang}): ${dlLinks[0].href}`);
+        assert.ok(dlLinks.some((l) => l.href.endsWith(exp.steelSuffix)), `Steel Brief PDF link mismatch (${lang})`);
         assert.ok(dlLinks.some((l) => l.href.endsWith(exp.stepSuffix)), `STEP link mismatch (${lang})`);
         assert.ok(dlLinks.some((l) => l.href.endsWith(exp.xlsxSuffix)), `Excel link mismatch (${lang})`);
 

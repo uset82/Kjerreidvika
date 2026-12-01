@@ -2,41 +2,41 @@
   "origin": "http://127.0.0.1:8766",
   "revision": "R8",
   "defaultLanguage": "no",
-  "browser": "158.0.4370.33",
+  "browser": "158.0.4370.45",
   "cacheControlVerified": true,
   "stepTreeLocalized": true,
   "stages": {
     "existing": {
       "url": "http://127.0.0.1:8766/viewer/?revision=R8&stage=existing",
-      "loadMs": 1198,
+      "loadMs": 1424,
       "componentCount": 88,
       "canvasColors": 1858,
       "status": "passed"
     },
     "civil-eps": {
       "url": "http://127.0.0.1:8766/viewer/?revision=R8&stage=civil-eps",
-      "loadMs": 778,
+      "loadMs": 1031,
       "componentCount": 106,
       "canvasColors": 2006,
       "status": "passed"
     },
     "civil-mineral": {
       "url": "http://127.0.0.1:8766/viewer/?revision=R8&stage=civil-mineral",
-      "loadMs": 742,
+      "loadMs": 910,
       "componentCount": 105,
       "canvasColors": 1995,
       "status": "passed"
     },
     "steel": {
       "url": "http://127.0.0.1:8766/viewer/?revision=R8&stage=steel",
-      "loadMs": 753,
+      "loadMs": 842,
       "componentCount": 126,
       "canvasColors": 2096,
       "status": "passed"
     },
     "finished": {
       "url": "http://127.0.0.1:8766/viewer/?revision=R8&stage=finished",
-      "loadMs": 758,
+      "loadMs": 768,
       "componentCount": 112,
       "canvasColors": 2084,
       "status": "passed"
@@ -50,6 +50,10 @@
         "Åpne tilbud til DHL (PDF)": {
           "status": 200,
           "file": "Tilbud-DHL-Kjerreidvika-R8-NO.pdf"
+        },
+        "Stålmål og bilder A4 (PDF)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Stalkonstruksjon-Mal-NO.pdf"
         },
         "6 tekniske tegninger A3 (PDF)": {
           "status": 200,
@@ -78,6 +82,10 @@
           "status": 200,
           "file": "Proposal-DHL-Kjerreidvika-R8-EN.pdf"
         },
+        "Steel Dimensions & Photos (PDF)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Steel-Dimensions-Brief-EN.pdf"
+        },
         "6 Engineering Drawings A3 (PDF)": {
           "status": 200,
           "file": "Kjerreidvika-R8-Drawings-EN.pdf"
@@ -104,6 +112,10 @@
         "Abrir oferta ejecutiva DHL (PDF)": {
           "status": 200,
           "file": "Oferta-Preliminar-DHL-Kjerreidvika-R8-ES.pdf"
+        },
+        "Medidas Acero y Fotos (PDF)": {
+          "status": 200,
+          "file": "Kjerreidvika-R8-Dimensiones-Acero-ES.pdf"
         },
         "Planos A3 (PDF)": {
           "status": 200,
